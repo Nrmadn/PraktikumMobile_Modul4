@@ -61,7 +61,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Control Bar Pemutar Musik',
-      theme: ThemeData.dark(), // a. Gunakan theme gelap
+      theme: ThemeData.dark(), 
       home: Scaffold(
         appBar: AppBar(
           title: const Text("Pemutar Musik"),
@@ -72,20 +72,17 @@ class MyApp extends StatelessWidget {
             style: TextStyle(fontSize: 24),
           ),
         ),
-        // b. Letakkan Control Bar di bawah layar
         bottomNavigationBar: Container(
-          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 10), // c. padding
-          color: Colors.black54, // latar belakang Control Bar
+          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 10),
+          color: Colors.black54, 
           child: Row(
             children: [
-              // d. Isi Control Bar
               Expanded(
                 child: Icon(Icons.shuffle, color: Colors.white),
               ),
               Expanded(
                 child: Icon(Icons.skip_previous, color: Colors.white),
               ),
-              // f. Tombol Play lebih besar
               Flexible(
                 flex: 2,
                 fit: FlexFit.tight,
